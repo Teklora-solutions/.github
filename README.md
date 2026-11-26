@@ -9,7 +9,7 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)](https://www.langchain.com/)
 
-[Website](https://your-website.com) · [Email](mailto:hello@your-domain.com) · [LinkedIn](https://linkedin.com/company/your-company)
+[Website](https://teklora.co.ke) · [Email](mailto:info@teklora.co.ke) · [LinkedIn](https://www.linkedin.com/company/teklora-solutions-ke)
 
 </div>
 
